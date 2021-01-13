@@ -1,12 +1,3 @@
 
 ‘’emphasize text’‘
 
-== Journal ==
-
-
-== insights!==
-
-
-
-[[Category:BCH441_2020]]
-{{CC-BY}}
