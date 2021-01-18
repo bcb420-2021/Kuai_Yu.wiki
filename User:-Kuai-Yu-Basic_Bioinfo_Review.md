@@ -2,7 +2,7 @@
 ## Abstraction
 ### Objective
 1. Review concept of abstraction
-**estimated duration**: 0.5hr **Took**: hr
+**estimated duration**: 0.5hr **Took**: 0.5hr
 
 ### Procedure
 1. Read through the pdf
@@ -19,6 +19,31 @@
 - Ontology 
 > set of terms and set of relationships
 
+
+### Conclusion
+Abstraction is reviewed
+
+## Storing data
+### Objective
+1. Review concept of abstraction
+**estimated duration**: 0.5hr **Took**: 0.5hr
+
+### Procedure
+1. Read through the pdf
+- data format
+> fasta
+* * flat file format
+* * strings
+> GenBank
+* * GenBank flat file format
+> XML
+* * self-describing data format
+> JSON
+* * like a dictionary in python
+2. Read through the web page
+- Using R
+* * we can construct using dataframe and `rbind() `
+- using SQL
 
 ### Conclusion
 Abstraction is reviewed
