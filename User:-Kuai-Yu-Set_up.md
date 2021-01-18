@@ -1,5 +1,4 @@
-# Journal
-
+# Set up
 ## Set up Docker
 ### Objective
 1. Download and install docker desktop and set up notebook using docker
