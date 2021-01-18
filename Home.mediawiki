@@ -3,8 +3,8 @@ Hi, I am Kuai Yu. I am in third year bioinformatics specialist and computer scie
 Email: kuai.yu@mail.utoronto.ca
 
 = Journal =
-[[User: Kuai Yu/Set_up | <span style="color: #87CEEB;"> Set up]] 
-[[User: Kuai Yu/Basic_Bioinfo_Review | <span style="color: #87CEEB;"> Basic Bioinfo Review]] 
+[[User: Kuai Yu/Set_up | <span style="color: #87CEEB;"> Set up]] <br>
+[[User: Kuai Yu/Basic_Bioinfo_Review | <span style="color: #87CEEB;"> Basic Bioinfo Review]]  <br>
 
 = insights! =
 [[User: Kuai Yu/insights! | <span style="color: #87CEEB;"> insights!]] 
