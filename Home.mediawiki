@@ -4,6 +4,7 @@ Email: kuai.yu@mail.utoronto.ca
 
 = Journal =
 [[User: Kuai Yu/Set_up | <span style="color: #87CEEB;"> Set up]] 
+[[User: Kuai Yu/Basic_Bioinfo_Review | <span style="color: #87CEEB;"> Basic Bioinfo Review]] 
 
 = insights! =
 [[User: Kuai Yu/insights! | <span style="color: #87CEEB;"> insights!]] 
