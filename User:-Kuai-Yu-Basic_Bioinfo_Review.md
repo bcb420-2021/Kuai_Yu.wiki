@@ -46,4 +46,4 @@ Abstraction is reviewed
 - using SQL
 
 ### Conclusion
-Abstraction is reviewed
+Storing data using dataframe using R is reviewed
